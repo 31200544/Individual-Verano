@@ -1,0 +1,351 @@
+,"6-STOREY HOTEL  —  CONSTRUCTION SCHEDULE (4D), CPM, BILL OF QUANTITIES & COSTING (5D)",,,,,,,,,,,,,
+,"Zuitt BIM Capstone  •  Group: VERANO, John Earl Lawrence C.  |  RASONABLE, Isagani Carlo  |  CHUA, Ashley Amber  •  BSCE-CEM, University of San Carlos",,,,,,,,,,,,,
+,"LEGEND:  blue text = input you can edit (start date, holidays, durations, quantities, unit costs)  •  black text = formula (do not type over)  •  green = critical / subtotal  •  Contents: Item 3 Schedule + Gantt + CPM   Item 4 BOQ & Costing   Item 5 Subtotals & Overall Cost   Item 6 Write-up",,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,"ITEM 3 — CONSTRUCTION SCHEDULE (PHASES, ACTIVITIES, DATES, DURATION) + GANTT CHART",,,,,,,,,,,,,
+,"Dates use WORKDAY: Mon–Fri working days, holidays excluded. Start # = working days from project start. Change a duration and every later date, the CPM and the Gantt update.",,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,PROJECT DETAILS,,,Task ID,Phases,Task Name,Start Date,Duration (Days),End Date,Status,Start #,,,
+,IFC File,capstone-starter-template.ifc → 6-Storey Hotel,,A,Site Preparation & Mobilization,"Permits, mobilization & temporary facilities","Mon, Jan 4, 2027",10,"Fri, Jan 15, 2027",Not Started,0,,,
+,Start Date,"Mon, Jan 4, 2027",,B,,"Site clearing, survey & layout (gridlines 1-12 / A-H)","Mon, Jan 18, 2027",5,"Fri, Jan 22, 2027",Not Started,10,,,
+,End Date,"Thu, Mar 23, 2028",,C,Excavation & Earthworks,Excavation for 40 footings & underground cistern,"Mon, Jan 25, 2027",12,"Tue, Feb 9, 2027",Not Started,15,,,
+,Total Duration,306 working days  (445 calendar days),,D,,"Compaction, gravel bedding & lean concrete","Wed, Feb 10, 2027",5,"Tue, Feb 16, 2027",Not Started,27,,,
+,Work Time,"8:00 AM – 5:00 PM (8 hrs, 1 hr lunch)",,E,Foundation Works,Footings 2.0x2.0x0.5 m & pedestals 400x400 (40 sets),"Wed, Feb 17, 2027",15,"Wed, Mar 10, 2027",Not Started,32,,,
+,Work Days,Monday – Friday,,F,,Underground cistern 60 m³ & STP tank,"Wed, Feb 17, 2027",18,"Mon, Mar 15, 2027",Not Started,32,,,
+,Gross Floor Area,"6 floors × 1,127 m² = 6,762 m²",,G,,"Tie beams, backfill & GF slab-on-grade","Thu, Mar 11, 2027",12,"Tue, Mar 30, 2027",Not Started,47,,,
+,,,,H,Structural Frame (RC),GF columns + 2F beams & slab,"Wed, Mar 31, 2027",20,"Wed, Apr 28, 2027",Not Started,59,,,
+,"HOLIDAY CONSIDERATIONS (PH, excluded)",,,I,,2F columns + 3F beams & slab,"Thu, Apr 29, 2027",20,"Wed, May 26, 2027",Not Started,79,,,
+,"Jan 1, 2027",New Year's Day,,J,,3F columns + 4F beams & slab,"Thu, May 27, 2027",20,"Wed, Jun 23, 2027",Not Started,99,,,
+,"Feb 25, 2027",EDSA Revolution Anniv.,,K,,4F columns + 5F beams & slab,"Thu, Jun 24, 2027",20,"Wed, Jul 21, 2027",Not Started,119,,,
+,"Mar 25, 2027",Maundy Thursday,,L,,5F columns + 6F beams & slab,"Thu, Jul 22, 2027",20,"Wed, Aug 18, 2027",Not Started,139,,,
+,"Mar 26, 2027",Good Friday,,M,,"6F columns + roof deck slab, parapet & bulkheads","Thu, Aug 19, 2027",22,"Mon, Sep 20, 2027",Not Started,159,,,
+,"Apr 9, 2027",Araw ng Kagitingan,,N,Masonry & Wall Works,100 mm CHB walls GF-3F,"Thu, Jun 24, 2027",25,"Wed, Jul 28, 2027",Not Started,119,,,
+,"Aug 30, 2027",National Heroes Day,,O,,100 mm CHB walls 4F-6F,"Tue, Sep 21, 2027",25,"Mon, Oct 25, 2027",Not Started,181,,,
+,"Nov 1, 2027",All Saints' Day,,P,,"Plastering, all floors (both faces)","Tue, Oct 26, 2027",30,"Fri, Dec 10, 2027",Not Started,206,,,
+,"Nov 2, 2027",All Souls' Day,,Q,Roofing / Roof Deck Works,Roof deck waterproofing & roof drains,"Tue, Sep 21, 2027",10,"Mon, Oct 4, 2027",Not Started,181,,,
+,"Nov 30, 2027",Bonifacio Day,,R,,"Tank & ODU platforms, lightning protection","Tue, Oct 5, 2027",8,"Thu, Oct 14, 2027",Not Started,191,,,
+,"Dec 8, 2027",Immaculate Conception,,S,Plumbing & Sanitary,Underground sanitary/storm lines & grease trap,"Wed, Mar 31, 2027",10,"Wed, Apr 14, 2027",Not Started,59,,,
+,"Dec 24, 2027",Christmas Eve,,T,,"Plumbing rough-in GF-6F (risers, sleeves, branches)","Thu, Jul 29, 2027",30,"Thu, Sep 9, 2027",Not Started,144,,,
+,"Dec 30, 2027",Rizal Day,,U,,"Roof tanks 2x10,000 L & booster pump set","Fri, Oct 15, 2027",8,"Tue, Oct 26, 2027",Not Started,199,,,
+,"Dec 31, 2027",Last Day of the Year,,V,Fire Protection,Sprinkler & standpipe piping rough-in,"Thu, Jul 29, 2027",30,"Thu, Sep 9, 2027",Not Started,144,,,
+,"Feb 25, 2028",EDSA Revolution Anniv.,,W,,"Fire pump, jockey pump & FDC","Fri, Sep 10, 2027",10,"Thu, Sep 23, 2027",Not Started,174,,,
+,"Apr 13, 2028",Maundy Thursday,,X,Electrical Works,Conduits & boxes rough-in GF-6F,"Thu, Jul 29, 2027",30,"Thu, Sep 9, 2027",Not Started,144,,,
+,"Apr 14, 2028",Good Friday,,Y,,Wiring pull & panelboards,"Tue, Oct 26, 2027",20,"Wed, Nov 24, 2027",Not Started,206,,,
+,"May 1, 2028",Labor Day,,Z,,"MDP, ATS & 250 kVA genset","Thu, Nov 25, 2027",12,"Tue, Dec 14, 2027",Not Started,226,,,
+,"Jun 12, 2028",Independence Day,,AA,Mechanical / HVAC,VRF refrigerant piping & condensate drains,"Tue, Oct 26, 2027",25,"Thu, Dec 2, 2027",Not Started,206,,,
+,,,,AB,,VRF ODUs 4x45 kW & 148 indoor units,"Fri, Dec 3, 2027",15,"Mon, Dec 27, 2027",Not Started,231,,,
+,DELAY CONSIDERATIONS,,,AC,,Toilet exhaust & kitchen exhaust system,"Fri, Dec 3, 2027",10,"Fri, Dec 17, 2027",Not Started,231,,,
+,Typhoon / extreme rainfall,"Jul–Nov; suspend concreting & roof works, add 10–15 rain days buffer",,AD,Vertical Transportation,Lift installation (2 passenger + 1 service),"Tue, Sep 21, 2027",40,"Wed, Nov 17, 2027",Not Started,181,,,
+,Material shortage,"Rebar, ready-mix & imported VRF / lift lead time 8–12 wks — order early",,AE,,"Lift testing, inspection & permit","Wed, Dec 15, 2027",10,"Wed, Dec 29, 2027",Not Started,238,,,
+,Permit / inspection delay,"Building, fire (BFP) & lift permits; occupancy permit",,AF,Doors & Windows,Aluminum windows & glazing,"Mon, Dec 13, 2027",20,"Wed, Jan 12, 2028",Not Started,236,,,
+,Design changes (RFIs),Coordinate in BIM before release to site,,AG,,"Doors, fire doors & hardware","Mon, Dec 13, 2027",20,"Wed, Jan 12, 2028",Not Started,236,,,
+,Utility connection,VECO / MCWD service lead time,,AH,Finishes,"Gypsum board ceilings, all floors","Mon, Dec 13, 2027",25,"Wed, Jan 19, 2028",Not Started,236,,,
+,,,,AI,,Floor tiles & T&B wall tiles,"Mon, Dec 13, 2027",30,"Wed, Jan 26, 2028",Not Started,236,,,
+,,,,AJ,,Skim coat & painting,"Thu, Jan 27, 2028",25,"Thu, Mar 2, 2028",Not Started,266,,,
+,,,,AK,,Plumbing fixtures & water heaters (74 rooms),"Thu, Jan 27, 2028",15,"Wed, Feb 16, 2028",Not Started,266,,,
+,,,,AL,,"Light fixtures, wiring devices & FDAS","Thu, Jan 20, 2028",15,"Wed, Feb 9, 2028",Not Started,261,,,
+,,,,AM,,Sprinkler heads & fire hose cabinets,"Thu, Jan 20, 2028",8,"Mon, Jan 31, 2028",Not Started,261,,,
+,,,,AN,Final Adjustments & Cleaning,Testing & commissioning (MEPF),"Thu, Feb 17, 2028",15,"Thu, Mar 9, 2028",Not Started,281,,,
+,,,,AO,,"Punch list, final cleaning & turnover","Fri, Mar 10, 2028",10,"Thu, Mar 23, 2028",Not Started,296,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,ITEM 3 (cont.) — CRITICAL PATH METHOD (CPM),,,,,,,,,,,,,
+,"Forward pass: ES = max EF of predecessors, EF = ES + D.  Backward pass: LF = min LS of successors, LS = LF − D.  Float = LS − ES = LF − EF.",,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,Task,Phase,Description,Duration (days),Predecessor,ES,EF,LS,LF,Float,Critical? (Yes/No)
+,,,,A,Site Preparation & Mobilization,"Permits, mobilization & temporary facilities",10,—,0,10,0,10,0,Yes
+,,,,B,Site Preparation & Mobilization,"Site clearing, survey & layout (gridlines 1-12 / A-H)",5,A,10,15,10,15,0,Yes
+,,,,C,Excavation & Earthworks,Excavation for 40 footings & underground cistern,12,B,15,27,15,27,0,Yes
+,,,,D,Excavation & Earthworks,"Compaction, gravel bedding & lean concrete",5,C,27,32,27,32,0,Yes
+,,,,E,Foundation Works,Footings 2.0x2.0x0.5 m & pedestals 400x400 (40 sets),15,D,32,47,32,47,0,Yes
+,,,,F,Foundation Works,Underground cistern 60 m³ & STP tank,18,D,32,50,245,263,213,No
+,,,,G,Foundation Works,"Tie beams, backfill & GF slab-on-grade",12,E,47,59,47,59,0,Yes
+,,,,H,Structural Frame (RC),GF columns + 2F beams & slab,20,G,59,79,59,79,0,Yes
+,,,,I,Structural Frame (RC),2F columns + 3F beams & slab,20,H,79,99,79,99,0,Yes
+,,,,J,Structural Frame (RC),3F columns + 4F beams & slab,20,I,99,119,99,119,0,Yes
+,,,,K,Structural Frame (RC),4F columns + 5F beams & slab,20,J,119,139,119,139,0,Yes
+,,,,L,Structural Frame (RC),5F columns + 6F beams & slab,20,K,139,159,139,159,0,Yes
+,,,,M,Structural Frame (RC),"6F columns + roof deck slab, parapet & bulkheads",22,L,159,181,159,181,0,Yes
+,,,,N,Masonry & Wall Works,100 mm CHB walls GF-3F,25,J,119,144,156,181,37,No
+,,,,O,Masonry & Wall Works,100 mm CHB walls 4F-6F,25,"M, N",181,206,181,206,0,Yes
+,,,,P,Masonry & Wall Works,"Plastering, all floors (both faces)",30,O,206,236,206,236,0,Yes
+,,,,Q,Roofing / Roof Deck Works,Roof deck waterproofing & roof drains,10,M,181,191,248,258,67,No
+,,,,R,Roofing / Roof Deck Works,"Tank & ODU platforms, lightning protection",8,Q,191,199,258,266,67,No
+,,,,S,Plumbing & Sanitary,Underground sanitary/storm lines & grease trap,10,G,59,69,296,306,237,No
+,,,,T,Plumbing & Sanitary,"Plumbing rough-in GF-6F (risers, sleeves, branches)",30,N,144,174,206,236,62,No
+,,,,U,Plumbing & Sanitary,"Roof tanks 2x10,000 L & booster pump set",8,R,199,207,273,281,74,No
+,,,,V,Fire Protection,Sprinkler & standpipe piping rough-in,30,N,144,174,211,241,67,No
+,,,,W,Fire Protection,"Fire pump, jockey pump & FDC",10,"F, V",174,184,263,273,89,No
+,,,,X,Electrical Works,Conduits & boxes rough-in GF-6F,30,N,144,174,209,239,65,No
+,,,,Y,Electrical Works,Wiring pull & panelboards,20,"X, O",206,226,239,259,33,No
+,,,,Z,Electrical Works,"MDP, ATS & 250 kVA genset",12,Y,226,238,259,271,33,No
+,,,,AA,Mechanical / HVAC,VRF refrigerant piping & condensate drains,25,O,206,231,216,241,10,No
+,,,,AB,Mechanical / HVAC,VRF ODUs 4x45 kW & 148 indoor units,15,"AA, R",231,246,266,281,35,No
+,,,,AC,Mechanical / HVAC,Toilet exhaust & kitchen exhaust system,10,AA,231,241,271,281,40,No
+,,,,AD,Vertical Transportation,Lift installation (2 passenger + 1 service),40,M,181,221,231,271,50,No
+,,,,AE,Vertical Transportation,"Lift testing, inspection & permit",10,"AD, Z",238,248,271,281,33,No
+,,,,AF,Doors & Windows,Aluminum windows & glazing,20,P,236,256,276,296,40,No
+,,,,AG,Doors & Windows,"Doors, fire doors & hardware",20,P,236,256,276,296,40,No
+,,,,AH,Finishes,"Gypsum board ceilings, all floors",25,"T, V, X, AA, P",236,261,241,266,5,No
+,,,,AI,Finishes,Floor tiles & T&B wall tiles,30,"P, T",236,266,236,266,0,Yes
+,,,,AJ,Finishes,Skim coat & painting,25,"AH, AI",266,291,271,296,5,No
+,,,,AK,Finishes,Plumbing fixtures & water heaters (74 rooms),15,AI,266,281,266,281,0,Yes
+,,,,AL,Finishes,"Light fixtures, wiring devices & FDAS",15,"AH, Y",261,276,266,281,5,No
+,,,,AM,Finishes,Sprinkler heads & fire hose cabinets,8,"AH, W",261,269,273,281,12,No
+,,,,AN,Final Adjustments & Cleaning,Testing & commissioning (MEPF),15,"AB, AC, AE, AK, AL, AM, U",281,296,281,296,0,Yes
+,,,,AO,Final Adjustments & Cleaning,"Punch list, final cleaning & turnover",10,"AN, AJ, AF, AG",296,306,296,306,0,Yes
+,,,,,,PROJECT DURATION (working days),306,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,ITEM 4 & 5 — BILL OF QUANTITIES (BOQ) & COSTING PER PHASE,,,,,,,,,,,,,
+,"Total Cost = Quantity × Unit Cost.  Labor quantity = schedule duration × number of crews (updates when the schedule changes). Unit costs are Cebu/NCR retail estimates, ref. Nov 2026 — verify with supplier quotes.",,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,PROJECT DETAILS,,,Task ID,Phases,Task Name,Material,Size,Unit,Quantity,Unit Cost (₱),Total Cost (₱),Source,Remarks
+,Project Title,6-Storey Hotel (74 guest rooms),,A,Site Preparation & Mobilization,"Permits, mobilization & temporary facilities",Labor (2 teams of 4),per day,day,20.0,"₱4,500.00","₱90,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,2 team(s) × schedule duration
+,Owner / Client,Zuitt BIM Capstone — Group Verano / Rasonable / Chua,,,,,"Building & occupancy permit, bonds, insurance",—,lot,1.0,"₱450,000.00","₱450,000.00",LGU Cebu City OBO,Allowance
+,Site Location,"Cebu City, Philippines",,,,,"Field office, bunkhouse & warehouse",container type,lot,1.0,"₱380,000.00","₱380,000.00",Supplier quotation (request ≥3),Rental for project duration
+,Building Type,Commercial — Hotel,,,,,Perimeter fence (GI sheet on coco frame),2.4 m high,m,170.0,"₱1,850.00","₱314,500.00",https://www.citihardware.com,2×(49+23) + gate run
+,Lot Area,"approx. 1,400 m² (footprint 49.0 × 23.0 m = 1,127 m²)",,,,,Temporary power & water connection,—,lot,1.0,"₱180,000.00","₱180,000.00",VECO / MCWD,Allowance
+,Gross Floor Area,"6,762 m² (6 × 1,127 m²)",,,,,"Safety signage, PPE & first-aid",—,lot,1.0,"₱150,000.00","₱150,000.00",https://buildwelldepot.com,Safety program (DOLE D.O. 13)
+,No. of Storeys,"6 storeys + roof deck (3.00 m floor-to-floor, roof at +18.00)",,B,,"Site clearing, survey & layout (gridlines 1-12 / A-H)",Labor (team of 4),per day,day,5.0,"₱4,500.00","₱22,500.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,1 team(s) × schedule duration
+,Structure,"RC frame: 40 cols 400×400, beams 300×450, 100 mm slabs",,,,,Total station + operator,—,day,5.0,"₱3,500.00","₱17,500.00",Supplier quotation (request ≥3),"Rental, gridlines & benchmarks"
+,Currency,PHP (₱),,,,,Batter-board lumber,"1"" × 4"" × 10'",pc,120.0,₱95.00,"₱11,400.00",https://www.citihardware.com,
+,Price Reference Date,November 2026,,Subtotal — Site Preparation & Mobilization,,,,,,,,"₱1,615,900.00",,
+,"Labor rate (₱/day, team of 4)","₱4,500.00",,C,Excavation & Earthworks,Excavation for 40 footings & underground cistern,Labor (2 teams of 4),per day,day,24.0,"₱4,500.00","₱108,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,2 team(s) × schedule duration
+,,,,,,,Backhoe with operator (incl. fuel),0.8 m³ bucket,hr,23.0,"₱2,400.00","₱55,200.00",Supplier quotation (request ≥3),Excavation 666 m³ ÷ 30 m³/hr
+,,,,,,,Dump truck hauling (excess soil),10 m³,trip,34.0,"₱3,500.00","₱119,000.00",Supplier quotation (request ≥3),"40% hauled, 25% swell"
+,,,,D,,"Compaction, gravel bedding & lean concrete",Labor (2 teams of 4),per day,day,10.0,"₱4,500.00","₱45,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,2 team(s) × schedule duration
+,,,,,,,Gravel bedding,"G-1, 3/4""",m³,132.1,"₱1,200.00","₱158,520.00",Local aggregates supplier,Footing beds + 100 mm under SOG
+,,,,,,,Lean concrete,"2,500 psi, 50 mm",m³,9.7,"₱5,200.00","₱50,440.00",Local ready-mix batching plant (Cebu) — quotation,
+,,,,,,,Plate compactor rental,—,day,5.0,"₱1,800.00","₱9,000.00",Supplier quotation (request ≥3),
+,,,,Subtotal — Excavation & Earthworks,,,,,,,,"₱545,160.00",,
+,,,,E,Foundation Works,Footings 2.0x2.0x0.5 m & pedestals 400x400 (40 sets),Labor (3 teams of 4),per day,day,45.0,"₱4,500.00","₱202,500.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,3 team(s) × schedule duration
+,,,,,,,"Ready-mix concrete 4,000 psi",—,m³,89.6,"₱5,800.00","₱519,680.00",Local ready-mix batching plant (Cebu) — quotation,40 footings 2×2×0.5 + pedestals
+,,,,,,,Deformed rebar Grade 60,16–20 mm,kg,"8,960.0",₱58.00,"₱519,680.00",https://shop.wilcon.com.ph,≈100 kg/m³
+,,,,,,,Phenolic board (formwork),"½"" × 4' × 8'",sheet,29.0,"₱1,450.00","₱42,050.00",https://shop.wilcon.com.ph,3 reuses
+,,,,F,,Underground cistern 60 m³ & STP tank,Labor (2 teams of 4),per day,day,36.0,"₱4,500.00","₱162,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,2 team(s) × schedule duration
+,,,,,,,"Ready-mix concrete 4,000 psi + waterproofing admix",—,m³,35.0,"₱6,300.00","₱220,500.00",Local ready-mix batching plant (Cebu) — quotation,Cistern 60 m³ walls/base/cover
+,,,,,,,Deformed rebar Grade 60,12–16 mm,kg,"4,200.0",₱58.00,"₱243,600.00",https://shop.wilcon.com.ph,≈120 kg/m³
+,,,,,,,Packaged sewage treatment plant (STP),≈40 m³/day,set,1.0,"₱1,200,000.00","₱1,200,000.00",Supplier quotation (request ≥3),DENR effluent standard
+,,,,G,,"Tie beams, backfill & GF slab-on-grade",Labor (3 teams of 4),per day,day,36.0,"₱4,500.00","₱162,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,3 team(s) × schedule duration
+,,,,,,,"Ready-mix concrete 4,000 psi (tie beams)",300 × 400,m³,51.1,"₱5,800.00","₱296,380.00",Local ready-mix batching plant (Cebu) — quotation,426 m of beam lines
+,,,,,,,"Ready-mix concrete 3,000 psi (slab-on-grade)",100 mm,m³,112.7,"₱5,300.00","₱597,310.00",Local ready-mix batching plant (Cebu) — quotation,"1,127 m²"
+,,,,,,,Deformed rebar Grade 60,10–16 mm,kg,"12,289.0",₱58.00,"₱712,762.00",https://shop.wilcon.com.ph,TB 150 kg/m³ + SOG 10 mm @ 300
+,,,,,,,Polyethylene vapor barrier,0.15 mm,m²,"1,240.0",₱25.00,"₱31,000.00",https://www.citihardware.com,10% laps
+,,,,Subtotal — Foundation Works,,,,,,,,"₱4,909,462.00",,
+,,,,H,Structural Frame (RC),GF columns + 2F beams & slab,Labor (6 teams of 4),per day,day,120.0,"₱4,500.00","₱540,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,6 team(s) × schedule duration
+,,,,,,,"Ready-mix concrete 4,000 psi (27.6 MPa)",pumped,m³,170.5,"₱5,800.00","₱988,900.00",Local ready-mix batching plant (Cebu) — quotation,40 cols 0.4×0.4×2.9 + beams 426 m × 0.30×0.35 + slab 100 mm
+,,,,,,,Deformed rebar Grade 60,10–25 mm,kg,"20,517.0",₱58.00,"₱1,189,986.00",https://shop.wilcon.com.ph,"200 kg/m³ cols, 160 beams, 90 slab"
+,,,,,,,Tie wire,#16 GI,kg,308.0,₱95.00,"₱29,260.00",https://www.citihardware.com,1.5% of rebar weight
+,,,,,,,Phenolic board (formwork),"½"" × 4' × 8'",sheet,142.0,"₱1,450.00","₱205,900.00",https://shop.wilcon.com.ph,"formwork area ÷ 2.97 m², 4 reuses"
+,,,,,,,Coco lumber (shoring/framing),"2"" × 3"" × 10'",pc,506.0,₱165.00,"₱83,490.00",https://www.citihardware.com,"0.9 pc/m², 3 reuses"
+,,,,I,,2F columns + 3F beams & slab,Labor (6 teams of 4),per day,day,120.0,"₱4,500.00","₱540,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,6 team(s) × schedule duration
+,,,,,,,"Ready-mix concrete 4,000 psi (27.6 MPa)",pumped,m³,170.5,"₱5,800.00","₱988,900.00",Local ready-mix batching plant (Cebu) — quotation,40 cols 0.4×0.4×2.9 + beams 426 m × 0.30×0.35 + slab 100 mm
+,,,,,,,Deformed rebar Grade 60,10–25 mm,kg,"20,517.0",₱58.00,"₱1,189,986.00",https://shop.wilcon.com.ph,"200 kg/m³ cols, 160 beams, 90 slab"
+,,,,,,,Tie wire,#16 GI,kg,308.0,₱95.00,"₱29,260.00",https://www.citihardware.com,1.5% of rebar weight
+,,,,,,,Phenolic board (formwork),"½"" × 4' × 8'",sheet,142.0,"₱1,450.00","₱205,900.00",https://shop.wilcon.com.ph,"formwork area ÷ 2.97 m², 4 reuses"
+,,,,,,,Coco lumber (shoring/framing),"2"" × 3"" × 10'",pc,506.0,₱165.00,"₱83,490.00",https://www.citihardware.com,"0.9 pc/m², 3 reuses"
+,,,,J,,3F columns + 4F beams & slab,Labor (6 teams of 4),per day,day,120.0,"₱4,500.00","₱540,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,6 team(s) × schedule duration
+,,,,,,,"Ready-mix concrete 4,000 psi (27.6 MPa)",pumped,m³,170.5,"₱5,800.00","₱988,900.00",Local ready-mix batching plant (Cebu) — quotation,40 cols 0.4×0.4×2.9 + beams 426 m × 0.30×0.35 + slab 100 mm
+,,,,,,,Deformed rebar Grade 60,10–25 mm,kg,"20,517.0",₱58.00,"₱1,189,986.00",https://shop.wilcon.com.ph,"200 kg/m³ cols, 160 beams, 90 slab"
+,,,,,,,Tie wire,#16 GI,kg,308.0,₱95.00,"₱29,260.00",https://www.citihardware.com,1.5% of rebar weight
+,,,,,,,Phenolic board (formwork),"½"" × 4' × 8'",sheet,142.0,"₱1,450.00","₱205,900.00",https://shop.wilcon.com.ph,"formwork area ÷ 2.97 m², 4 reuses"
+,,,,,,,Coco lumber (shoring/framing),"2"" × 3"" × 10'",pc,506.0,₱165.00,"₱83,490.00",https://www.citihardware.com,"0.9 pc/m², 3 reuses"
+,,,,K,,4F columns + 5F beams & slab,Labor (6 teams of 4),per day,day,120.0,"₱4,500.00","₱540,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,6 team(s) × schedule duration
+,,,,,,,"Ready-mix concrete 4,000 psi (27.6 MPa)",pumped,m³,170.5,"₱5,800.00","₱988,900.00",Local ready-mix batching plant (Cebu) — quotation,40 cols 0.4×0.4×2.9 + beams 426 m × 0.30×0.35 + slab 100 mm
+,,,,,,,Deformed rebar Grade 60,10–25 mm,kg,"20,517.0",₱58.00,"₱1,189,986.00",https://shop.wilcon.com.ph,"200 kg/m³ cols, 160 beams, 90 slab"
+,,,,,,,Tie wire,#16 GI,kg,308.0,₱95.00,"₱29,260.00",https://www.citihardware.com,1.5% of rebar weight
+,,,,,,,Phenolic board (formwork),"½"" × 4' × 8'",sheet,142.0,"₱1,450.00","₱205,900.00",https://shop.wilcon.com.ph,"formwork area ÷ 2.97 m², 4 reuses"
+,,,,,,,Coco lumber (shoring/framing),"2"" × 3"" × 10'",pc,506.0,₱165.00,"₱83,490.00",https://www.citihardware.com,"0.9 pc/m², 3 reuses"
+,,,,L,,5F columns + 6F beams & slab,Labor (6 teams of 4),per day,day,120.0,"₱4,500.00","₱540,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,6 team(s) × schedule duration
+,,,,,,,"Ready-mix concrete 4,000 psi (27.6 MPa)",pumped,m³,170.5,"₱5,800.00","₱988,900.00",Local ready-mix batching plant (Cebu) — quotation,40 cols 0.4×0.4×2.9 + beams 426 m × 0.30×0.35 + slab 100 mm
+,,,,,,,Deformed rebar Grade 60,10–25 mm,kg,"20,517.0",₱58.00,"₱1,189,986.00",https://shop.wilcon.com.ph,"200 kg/m³ cols, 160 beams, 90 slab"
+,,,,,,,Tie wire,#16 GI,kg,308.0,₱95.00,"₱29,260.00",https://www.citihardware.com,1.5% of rebar weight
+,,,,,,,Phenolic board (formwork),"½"" × 4' × 8'",sheet,142.0,"₱1,450.00","₱205,900.00",https://shop.wilcon.com.ph,"formwork area ÷ 2.97 m², 4 reuses"
+,,,,,,,Coco lumber (shoring/framing),"2"" × 3"" × 10'",pc,506.0,₱165.00,"₱83,490.00",https://www.citihardware.com,"0.9 pc/m², 3 reuses"
+,,,,M,,"6F columns + roof deck slab, parapet & bulkheads",Labor (6 teams of 4),per day,day,132.0,"₱4,500.00","₱594,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,6 team(s) × schedule duration
+,,,,,,,"Ready-mix concrete 4,000 psi (27.6 MPa)",pumped,m³,208.3,"₱5,800.00","₱1,208,140.00",Local ready-mix batching plant (Cebu) — quotation,40 cols 0.4×0.4×2.9 + beams 426 m × 0.30×0.35 + slab 100 mm + parapet + 3 bulkheads
+,,,,,,,Deformed rebar Grade 60,10–25 mm,kg,"20,517.0",₱58.00,"₱1,189,986.00",https://shop.wilcon.com.ph,"200 kg/m³ cols, 160 beams, 90 slab"
+,,,,,,,Tie wire,#16 GI,kg,308.0,₱95.00,"₱29,260.00",https://www.citihardware.com,1.5% of rebar weight
+,,,,,,,Phenolic board (formwork),"½"" × 4' × 8'",sheet,142.0,"₱1,450.00","₱205,900.00",https://shop.wilcon.com.ph,"formwork area ÷ 2.97 m², 4 reuses"
+,,,,,,,Coco lumber (shoring/framing),"2"" × 3"" × 10'",pc,506.0,₱165.00,"₱83,490.00",https://www.citihardware.com,"0.9 pc/m², 3 reuses"
+,,,,Subtotal — Structural Frame (RC),,,,,,,,"₱18,498,456.00",,
+,,,,N,Masonry & Wall Works,100 mm CHB walls GF-3F,Labor (5 teams of 4),per day,day,125.0,"₱4,500.00","₱562,500.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,5 team(s) × schedule duration
+,,,,,,,Concrete hollow blocks (CHB),"4"" (100 mm)",pc,"59,714.0",₱18.00,"₱1,074,852.00",https://shop.wilcon.com.ph,12.5 pcs/m² + 5% waste
+,,,,,,,Portland cement (mortar & cell fill),40 kg,bag,"2,375.0",₱265.00,"₱629,375.00",https://shop.wilcon.com.ph,0.522 bag/m² (Class B)
+,,,,,,,Washed sand,S-1,m³,197.9,"₱1,650.00","₱326,535.00",Local aggregates supplier,0.0435 m³/m²
+,,,,,,,Rebar for CHB,10 mm,kg,"8,189.0",₱58.00,"₱474,962.00",https://shop.wilcon.com.ph,"V @ 0.80, H every 3rd course"
+,,,,O,,100 mm CHB walls 4F-6F,Labor (5 teams of 4),per day,day,125.0,"₱4,500.00","₱562,500.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,5 team(s) × schedule duration
+,,,,,,,Concrete hollow blocks (CHB),"4"" (100 mm)",pc,"61,899.0",₱18.00,"₱1,114,182.00",https://shop.wilcon.com.ph,12.5 pcs/m² + 5% waste
+,,,,,,,Portland cement (mortar & cell fill),40 kg,bag,"2,462.0",₱265.00,"₱652,430.00",https://shop.wilcon.com.ph,0.522 bag/m² (Class B)
+,,,,,,,Washed sand,S-1,m³,205.1,"₱1,650.00","₱338,415.00",Local aggregates supplier,0.0435 m³/m²
+,,,,,,,Rebar for CHB,10 mm,kg,"8,489.0",₱58.00,"₱492,362.00",https://shop.wilcon.com.ph,"V @ 0.80, H every 3rd course"
+,,,,P,,"Plastering, all floors (both faces)",Labor (6 teams of 4),per day,day,180.0,"₱4,500.00","₱810,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,6 team(s) × schedule duration
+,,,,,,,Portland cement (plaster),40 kg,bag,"3,707.0",₱265.00,"₱982,355.00",https://shop.wilcon.com.ph,"16 mm both faces, 0.2 bag/m²"
+,,,,,,,Washed sand (plaster),S-1 fine,m³,333.6,"₱1,650.00","₱550,440.00",Local aggregates supplier,0.018 m³/m²
+,,,,Subtotal — Masonry & Wall Works,,,,,,,,"₱8,570,908.00",,
+,,,,Q,Roofing / Roof Deck Works,Roof deck waterproofing & roof drains,Labor (2 teams of 4),per day,day,20.0,"₱4,500.00","₱90,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,2 team(s) × schedule duration
+,,,,,,,Cementitious waterproofing (2-coat),20 kg set,set,155.0,"₱2,450.00","₱379,750.00",https://shop.wilcon.com.ph,"8 m²/set, roof + upturns"
+,,,,,,,Roof drain with dome strainer,"4"" (100 mm)",pc,8.0,"₱1,250.00","₱10,000.00",https://shop.wilcon.com.ph,8 drains per roof plan
+,,,,R,,"Tank & ODU platforms, lightning protection",Labor (2 teams of 4),per day,day,16.0,"₱4,500.00","₱72,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,2 team(s) × schedule duration
+,,,,,,,Structural steel (platforms),C-channel / angle,kg,"1,800.0",₱85.00,"₱153,000.00",https://www.citihardware.com,2 tank + 4 ODU stands
+,,,,,,,"Lightning protection system (air terminals, Cu tape, rods)",PEC / NFPA 780,lot,1.0,"₱185,000.00","₱185,000.00",Supplier quotation (request ≥3),"20 terminals, 4 down conductors"
+,,,,Subtotal — Roofing / Roof Deck Works,,,,,,,,"₱889,750.00",,
+,,,,S,Plumbing & Sanitary,Underground sanitary/storm lines & grease trap,Labor (2 teams of 4),per day,day,20.0,"₱4,500.00","₱90,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,2 team(s) × schedule duration
+,,,,,,,uPVC sanitary pipe,150 mm × 3 m,pc,40.0,"₱1,450.00","₱58,000.00",https://shop.wilcon.com.ph,Building sewer to STP
+,,,,,,,uPVC pipe (storm),100 mm × 3 m,pc,60.0,₱780.00,"₱46,800.00",https://shop.wilcon.com.ph,8 downspouts to catch basins
+,,,,,,,Grease trap (kitchen),precast,set,1.0,"₱85,000.00","₱85,000.00",Supplier quotation (request ≥3),
+,,,,,,,Catch basins,600 × 600,pc,8.0,"₱9,500.00","₱76,000.00",Local precast,
+,,,,T,,"Plumbing rough-in GF-6F (risers, sleeves, branches)",Labor (4 teams of 4),per day,day,120.0,"₱4,500.00","₱540,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,4 team(s) × schedule duration
+,,,,,,,PPR pipe (cold/hot water),25 mm × 4 m,pc,600.0,₱360.00,"₱216,000.00",https://shop.wilcon.com.ph,≈8 pcs/room + risers
+,,,,,,,uPVC sanitary pipe,100 mm × 3 m,pc,220.0,₱780.00,"₱171,600.00",https://shop.wilcon.com.ph,Soil stacks & branches
+,,,,,,,uPVC vent / waste pipe,50 mm × 3 m,pc,300.0,₱320.00,"₱96,000.00",https://shop.wilcon.com.ph,
+,,,,,,,"Fittings, valves & hangers",assorted,lot,1.0,"₱420,000.00","₱420,000.00",https://www.citihardware.com,≈35% of pipe cost
+,,,,U,,"Roof tanks 2x10,000 L & booster pump set",Labor (2 teams of 4),per day,day,16.0,"₱4,500.00","₱72,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,2 team(s) × schedule duration
+,,,,,,,Polyethylene water tank,"10,000 L",pc,2.0,"₱72,000.00","₱144,000.00",https://shop.wilcon.com.ph,Roof tanks per MEP
+,,,,,,,Booster pump set w/ pressure tank,2 × 3 HP,set,1.0,"₱185,000.00","₱185,000.00",Supplier quotation (request ≥3),
+,,,,Subtotal — Plumbing & Sanitary,,,,,,,,"₱2,200,400.00",,
+,,,,V,Fire Protection,Sprinkler & standpipe piping rough-in,Labor (4 teams of 4),per day,day,120.0,"₱4,500.00","₱540,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,4 team(s) × schedule duration
+,,,,,,,Black iron pipe Sch. 40 (sprinkler & standpipe),25–100 mm,m,"3,200.0",₱680.00,"₱2,176,000.00",Supplier quotation (request ≥3),Branch lines + 2 standpipes
+,,,,,,,"Grooved fittings, hangers & valves",assorted,lot,1.0,"₱650,000.00","₱650,000.00",Supplier quotation (request ≥3),
+,,,,W,,"Fire pump, jockey pump & FDC",Labor (2 teams of 4),per day,day,20.0,"₱4,500.00","₱90,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,2 team(s) × schedule duration
+,,,,,,,Fire pump set (electric + jockey + controller),"500 gpm, UL/FM",set,1.0,"₱1,950,000.00","₱1,950,000.00",Supplier quotation (request ≥3),NFPA 20 / RA 9514
+,,,,,,,Fire department connection (FDC),"Siamese 2½""",set,1.0,"₱45,000.00","₱45,000.00",Supplier quotation (request ≥3),
+,,,,Subtotal — Fire Protection,,,,,,,,"₱5,451,000.00",,
+,,,,X,Electrical Works,Conduits & boxes rough-in GF-6F,Labor (4 teams of 4),per day,day,120.0,"₱4,500.00","₱540,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,4 team(s) × schedule duration
+,,,,,,,PVC conduit,20 mm × 3 m,pc,"2,800.0",₱95.00,"₱266,000.00",https://shop.wilcon.com.ph,
+,,,,,,,Utility / junction boxes,"4"" × 2""",pc,"3,000.0",₱28.00,"₱84,000.00",https://shop.wilcon.com.ph,
+,,,,Y,,Wiring pull & panelboards,Labor (4 teams of 4),per day,day,80.0,"₱4,500.00","₱360,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,4 team(s) × schedule duration
+,,,,,,,THHN wire,3.5 mm² × 150 m,roll,90.0,"₱4,950.00","₱445,500.00",https://shop.wilcon.com.ph,Lighting & outlets
+,,,,,,,THHN wire,5.5 mm² × 150 m,roll,40.0,"₱7,400.00","₱296,000.00",https://shop.wilcon.com.ph,AC & heater circuits
+,,,,,,,Guest-room load center,6-branch,set,74.0,"₱4,800.00","₱355,200.00",https://shop.wilcon.com.ph,1 per room
+,,,,,,,Floor panelboard,"3φ, 42-circuit",set,12.0,"₱38,000.00","₱456,000.00",Supplier quotation (request ≥3),2 per floor
+,,,,Z,,"MDP, ATS & 250 kVA genset",Labor (3 teams of 4),per day,day,36.0,"₱4,500.00","₱162,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,3 team(s) × schedule duration
+,,,,,,,Main distribution panel (MDP),800 A,set,1.0,"₱650,000.00","₱650,000.00",Supplier quotation (request ≥3),
+,,,,,,,Automatic transfer switch (ATS),800 A,set,1.0,"₱380,000.00","₱380,000.00",Supplier quotation (request ≥3),
+,,,,,,,Diesel generator set,250 kVA standby,set,1.0,"₱2,650,000.00","₱2,650,000.00",Supplier quotation (request ≥3),w/ sound-attenuated canopy
+,,,,,,,Feeder cable,60 mm² THHN,m,250.0,"₱1,150.00","₱287,500.00",Supplier quotation (request ≥3),Risers to floor panels
+,,,,Subtotal — Electrical Works,,,,,,,,"₱6,932,200.00",,
+,,,,AA,Mechanical / HVAC,VRF refrigerant piping & condensate drains,Labor (4 teams of 4),per day,day,100.0,"₱4,500.00","₱450,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,4 team(s) × schedule duration
+,,,,,,,"Copper refrigerant pipe (pair, insulated)",6.35/12.7 mm,m,"2,200.0",₱950.00,"₱2,090,000.00",Supplier quotation (request ≥3),≈15 m per indoor unit
+,,,,,,,Refnet branch joints,VRF,set,148.0,"₱4,500.00","₱666,000.00",Supplier quotation (request ≥3),
+,,,,,,,uPVC condensate drain,25 mm × 3 m,pc,450.0,₱120.00,"₱54,000.00",https://shop.wilcon.com.ph,
+,,,,AB,,VRF ODUs 4x45 kW & 148 indoor units,Labor (3 teams of 4),per day,day,45.0,"₱4,500.00","₱202,500.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,3 team(s) × schedule duration
+,,,,,,,VRF outdoor unit,45 kW,set,4.0,"₱950,000.00","₱3,800,000.00",Supplier quotation (request ≥3),Roof deck
+,,,,,,,VRF wall-mounted indoor unit,2.2–2.8 kW,set,148.0,"₱48,000.00","₱7,104,000.00",Supplier quotation (request ≥3),2 per guest room
+,,,,AC,,Toilet exhaust & kitchen exhaust system,Labor (2 teams of 4),per day,day,20.0,"₱4,500.00","₱90,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,2 team(s) × schedule duration
+,,,,,,,Ceiling exhaust fan (T&B),150 mm,pc,82.0,"₱1,800.00","₱147,600.00",https://shop.wilcon.com.ph,74 rooms + 8 public
+,,,,,,,Kitchen hood & exhaust system,SS hood + duct + fan,set,1.0,"₱280,000.00","₱280,000.00",Supplier quotation (request ≥3),
+,,,,Subtotal — Mechanical / HVAC,,,,,,,,"₱14,884,100.00",,
+,,,,AD,Vertical Transportation,Lift installation (2 passenger + 1 service),Labor (2 teams of 4),per day,day,80.0,"₱4,500.00","₱360,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,2 team(s) × schedule duration
+,,,,,,,Passenger elevator,"13-person, 7 stops",unit,2.0,"₱3,400,000.00","₱6,800,000.00",Supplier quotation (request ≥3),Supply & install
+,,,,,,,Service elevator,"1,000 kg, 7 stops",unit,1.0,"₱3,000,000.00","₱3,000,000.00",Supplier quotation (request ≥3),Supply & install
+,,,,AE,,"Lift testing, inspection & permit",Labor (team of 4),per day,day,10.0,"₱4,500.00","₱45,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,1 team(s) × schedule duration
+,,,,,,,Third-party lift inspection & permit,—,lot,1.0,"₱85,000.00","₱85,000.00",DOLE / LGU,
+,,,,Subtotal — Vertical Transportation,,,,,,,,"₱10,290,000.00",,
+,,,,AF,Doors & Windows,Aluminum windows & glazing,Labor (4 teams of 4),per day,day,80.0,"₱4,500.00","₱360,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,4 team(s) × schedule duration
+,,,,,,,Aluminum windows w/ 6 mm clear glass,powder-coated,m²,538.0,"₱5,800.00","₱3,120,400.00",Supplier quotation (request ≥3),W1–W6 area from model (538 m²)
+,,,,AG,,"Doors, fire doors & hardware",Labor (4 teams of 4),per day,day,80.0,"₱4,500.00","₱360,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,4 team(s) × schedule duration
+,,,,,,,Solid-core flush door + jamb + lockset (D2),900 × 2100,set,74.0,"₱9,500.00","₱703,000.00",https://shop.wilcon.com.ph,Guest room entry w/ closer
+,,,,,,,PVC/flush T&B door (D3),750 × 2100,set,74.0,"₱5,800.00","₱429,200.00",https://shop.wilcon.com.ph,
+,,,,,,,Sliding glass door (D7),3000 × 2100,set,74.0,"₱22,000.00","₱1,628,000.00",Supplier quotation (request ≥3),Room / balcony
+,,,,,,,Service / office door (D5),900 × 2100,set,44.0,"₱6,800.00","₱299,200.00",https://shop.wilcon.com.ph,
+,,,,,,,"1-hr fire-rated steel door (D4, D6, D8)",1000 × 2100,set,15.0,"₱28,000.00","₱420,000.00",Supplier quotation (request ≥3),"Stairs & exits, panic bar"
+,,,,,,,Main entrance glass door (D1) + kitchen door (D9),2000 × 2400,lot,1.0,"₱107,000.00","₱107,000.00",Supplier quotation (request ≥3),
+,,,,Subtotal — Doors & Windows,,,,,,,,"₱7,426,800.00",,
+,,,,AH,Finishes,"Gypsum board ceilings, all floors",Labor (5 teams of 4),per day,day,125.0,"₱4,500.00","₱562,500.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,5 team(s) × schedule duration
+,,,,,,,Gypsum board,12 mm × 4' × 8',sheet,"2,033.0",₱480.00,"₱975,840.00",https://shop.wilcon.com.ph,85% of GFA ceiled + 5% waste
+,,,,,,,Metal furring & carrying channels,—,m²,"5,748.0",₱260.00,"₱1,494,480.00",https://shop.wilcon.com.ph,
+,,,,AI,,Floor tiles & T&B wall tiles,Labor (6 teams of 4),per day,day,180.0,"₱4,500.00","₱810,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,6 team(s) × schedule duration
+,,,,,,,Porcelain floor tiles,600 × 600,m²,"6,532.0",₱780.00,"₱5,094,960.00",https://shop.wilcon.com.ph,92% of GFA + 5% waste
+,,,,,,,Ceramic wall tiles (T&B),300 × 600,m²,"1,446.0",₱620.00,"₱896,520.00",https://shop.wilcon.com.ph,7 m perimeter × 2.4 m per T&B
+,,,,,,,Tile adhesive,25 kg,bag,"1,900.0",₱420.00,"₱798,000.00",https://shop.wilcon.com.ph,4 m²/bag
+,,,,AJ,,Skim coat & painting,Labor (6 teams of 4),per day,day,150.0,"₱4,500.00","₱675,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,6 team(s) × schedule duration
+,,,,,,,Skim coat,20 kg,bag,"1,650.0",₱380.00,"₱627,000.00",https://shop.wilcon.com.ph,"Walls both faces + ceilings ≈ 24,750 m²"
+,,,,,,,Acrylic primer,4 L gal,gal,990.0,₱900.00,"₱891,000.00",https://shop.wilcon.com.ph,"1 coat, 25 m²/gal"
+,,,,,,,Latex paint (semi-gloss),4 L gal,gal,"1,980.0","₱1,050.00","₱2,079,000.00",https://shop.wilcon.com.ph,2 coats
+,,,,AK,,Plumbing fixtures & water heaters (74 rooms),Labor (3 teams of 4),per day,day,45.0,"₱4,500.00","₱202,500.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,3 team(s) × schedule duration
+,,,,,,,Water closet (one-piece),—,set,82.0,"₱6,800.00","₱557,600.00",https://shop.wilcon.com.ph,74 rooms + 8 public
+,,,,,,,Lavatory w/ faucet,—,set,80.0,"₱3,600.00","₱288,000.00",https://shop.wilcon.com.ph,
+,,,,,,,Shower set,—,set,74.0,"₱3,200.00","₱236,800.00",https://shop.wilcon.com.ph,
+,,,,,,,Electric water heater,30 L,set,74.0,"₱7,800.00","₱577,200.00",https://shop.wilcon.com.ph,1 per room
+,,,,AL,,"Light fixtures, wiring devices & FDAS",Labor (4 teams of 4),per day,day,60.0,"₱4,500.00","₱270,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,4 team(s) × schedule duration
+,,,,,,,LED downlight,12 W,pc,850.0,₱450.00,"₱382,500.00",https://shop.wilcon.com.ph,6/room + common
+,,,,,,,Convenience outlet / GFCI,duplex,pc,670.0,₱220.00,"₱147,400.00",https://shop.wilcon.com.ph,
+,,,,,,,Switches & key-card switch,—,pc,374.0,₱420.00,"₱157,080.00",https://shop.wilcon.com.ph,74 key-card + 300 switches
+,,,,,,,Smoke detector (addressable),—,pc,208.0,"₱1,600.00","₱332,800.00",Supplier quotation (request ≥3),2/room + common
+,,,,,,,FDAS main panel & notification devices,—,set,1.0,"₱220,000.00","₱220,000.00",Supplier quotation (request ≥3),RA 9514
+,,,,AM,,Sprinkler heads & fire hose cabinets,Labor (2 teams of 4),per day,day,16.0,"₱4,500.00","₱72,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,2 team(s) × schedule duration
+,,,,,,,"Sprinkler head, pendent","K5.6, 68 °C",pc,450.0,₱480.00,"₱216,000.00",Supplier quotation (request ≥3),4/room + corridors
+,,,,,,,Fire hose cabinet w/ extinguisher,"1½"" hose",set,12.0,"₱28,000.00","₱336,000.00",Supplier quotation (request ≥3),2 per floor
+,,,,Subtotal — Finishes,,,,,,,,"₱18,900,180.00",,
+,,,,AN,Final Adjustments & Cleaning,Testing & commissioning (MEPF),Labor (3 teams of 4),per day,day,45.0,"₱4,500.00","₱202,500.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,3 team(s) × schedule duration
+,,,,,,,MEPF testing & commissioning,—,lot,1.0,"₱350,000.00","₱350,000.00",Supplier quotation (request ≥3),"Hydro, megger, TAB, fire tests"
+,,,,AO,,"Punch list, final cleaning & turnover",Labor (3 teams of 4),per day,day,30.0,"₱4,500.00","₱135,000.00",DPWH / DOLE RTWPB VII labor rates — https://nwpc.dole.gov.ph,3 team(s) × schedule duration
+,,,,,,,Cleaning supplies & equipment,—,lot,1.0,"₱60,000.00","₱60,000.00",https://buildwelldepot.com,
+,,,,,,,Debris hauling,10 m³,trip,20.0,"₱3,500.00","₱70,000.00",Supplier quotation (request ≥3),
+,,,,Subtotal — Final Adjustments & Cleaning,,,,,,,,"₱817,500.00",,
+,,,,OVERALL TOTAL CONSTRUCTION COST,,,,,,,,"₱101,931,816.00",,
+,,,,,,,,,,,"Cost per m² of GFA (6,762 m²)","₱15,074.21",,
+,,,,"Note: direct cost only (materials + labor + equipment). For a bid, add OCM ≈ 10–15%, contractor's profit ≈ 10% and 12% VAT. Blue cells are inputs: replace with your actual canvass prices.",,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,ITEM 5 — SUBTOTAL PER PHASE & OVERALL PROJECT COST,,,,,,,,,,,,,
+,Linked to the BOQ subtotals above.,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,No.,Phase,,Subtotal Cost (₱),% of Total,Cost / m² GFA,,,,,
+,,,,1,Site Preparation & Mobilization,,"₱1,615,900.00",1.6%,₱239,,,,,
+,,,,2,Excavation & Earthworks,,"₱545,160.00",0.5%,₱81,,,,,
+,,,,3,Foundation Works,,"₱4,909,462.00",4.8%,₱726,,,,,
+,,,,4,Structural Frame (RC),,"₱18,498,456.00",18.1%,"₱2,736",,,,,
+,,,,5,Masonry & Wall Works,,"₱8,570,908.00",8.4%,"₱1,268",,,,,
+,,,,6,Roofing / Roof Deck Works,,"₱889,750.00",0.9%,₱132,,,,,
+,,,,7,Plumbing & Sanitary,,"₱2,200,400.00",2.2%,₱325,,,,,
+,,,,8,Fire Protection,,"₱5,451,000.00",5.3%,₱806,,,,,
+,,,,9,Electrical Works,,"₱6,932,200.00",6.8%,"₱1,025",,,,,
+,,,,10,Mechanical / HVAC,,"₱14,884,100.00",14.6%,"₱2,201",,,,,
+,,,,11,Vertical Transportation,,"₱10,290,000.00",10.1%,"₱1,522",,,,,
+,,,,12,Doors & Windows,,"₱7,426,800.00",7.3%,"₱1,098",,,,,
+,,,,13,Finishes,,"₱18,900,180.00",18.5%,"₱2,795",,,,,
+,,,,14,Final Adjustments & Cleaning,,"₱817,500.00",0.8%,₱121,,,,,
+,,,,OVERALL PROJECT COST,,,"₱101,931,816.00",100.0%,"₱15,074",,,,,
+,,,,Check: overall cost here = BOQ overall total →,,,OK — matches,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,"ITEM 6 — SHORT WRITE-UP: SUSTAINABILITY, FACILITY MANAGEMENT & SAFETY",,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,"a. (Sustainability): What sustainable materials or methods could reduce energy use, water use, or carbon footprint?",,,,,,,,,,,,,
+,Target,,,Sustainable material / method,,,,Applied to our 6-storey hotel,,,,,,
+,Energy use,,,Inverter VRF air-conditioning + key-card switches,,,,"4 × 45 kW VRF outdoor units and 148 indoor units; the key card cuts AC and lights when a room is empty, which is most of the day.",,,,,,
+,Energy use,,,LED lighting and occupancy/daylight sensors,,,,"≈850 LED downlights (12 W vs 40–60 W old type); sensors in corridors, stairs and back-of-house.",,,,,,
+,Energy use,,,Low-E / tinted glass on the east and west façades,,,,538 m² of windows; less solar heat → smaller cooling load (see the value-engineering table).,,,,,,
+,Energy use,,,Solar PV on the roof deck; heat-pump water heaters,,,,Free roof area beside the ODUs and tanks can carry PV to offset common-area loads; a heat pump uses ≈60% less energy than 74 electric heaters.,,,,,,
+,Water use,,,Rainwater harvesting,,,,"Rain from the 1,127 m² roof (8 roof drains) goes to the 60 m³ cistern for toilet flushing, cleaning and landscaping.",,,,,,
+,Water use,,,Low-flow fixtures and wastewater recycling,,,,"Dual-flush WCs, aerated faucets, low-flow showers in 74 rooms; STP-treated water reused for flushing/irrigation.",,,,,,
+,Carbon footprint,,,Lower-carbon materials,,,,AAC blocks on the upper floors (lighter → less concrete and steel in the frame); blended cement (Type 1P) or fly-ash concrete; recycled-content rebar; low-VOC paint.,,,,,,
+,Carbon footprint,,,Less waste through BIM,,,,BIM quantity take-off (our BOQ) orders exact quantities; clash detection avoids demolition and rework; 4D schedule allows just-in-time delivery and fewer truck trips.,,,,,,
+,,,,,,,,,,,,,,
+,"b. (Facility Management): After construction, what information should be handed over to building owners (e.g., manuals, maintenance schedules)?",,,,,,,,,,,,,
+,Handover item,,,What it contains,,,,Why the hotel owner needs it,,,,,,
+,As-built BIM model (IFC) + as-built drawings,,,"Architectural, structural and MEPF model per storey (GF–6F, roof) with room numbers",,,,"Locate pipes, ducts, conduits and valves behind ceilings and walls before any repair or renovation.",,,,,,
+,Equipment register / asset list (COBie),,,"Make, model, serial no., capacity, location, supplier and installer of each asset",,,,"Covers VRF units, 3 lifts, fire and jockey pumps, 250 kVA genset, MDP/ATS, STP, booster pumps and 74 water heaters.",,,,,,
+,Operation & maintenance (O&M) manuals,,,"Manufacturer manuals, operating procedures, wiring and piping diagrams",,,,Lets the engineering staff run and troubleshoot equipment correctly.,,,,,,
+,Preventive maintenance schedule,,,"Tasks and intervals, e.g., AC filter cleaning monthly, lift PMS monthly, genset test run weekly, fire pump churn test weekly, STP desludging",,,,Prevents breakdowns; keeps the hotel open and guests comfortable.,,,,,,
+,Warranties & guarantees,,,"Start/end dates, coverage and contact person per item",,,,Claims repairs free of charge within the warranty period.,,,,,,
+,"Permits, test & commissioning certificates",,,"Occupancy permit, BFP FSIC, lift permits, electrical/plumbing test results",,,,Legal requirement for operation and annual renewal.,,,,,,
+,"Finish & door/room schedules, spare parts",,,"Tile, paint and fixture codes; door hardware; spare tiles, lamps, sprinkler heads",,,,Matching replacements when something breaks.,,,,,,
+,Emergency & safety plans,,,"Fire exit and evacuation plans, FDAS zoning, emergency contacts",,,,Staff training and guest safety.,,,,,,
+,,,,,,,,,,,,,,
+,"c. (Safety): What are potential safety risks during construction, and how can BIM help prevent accidents?",,,,,,,,,,,,,
+,Potential safety risk,,,Where it happens on our hotel,,,,How BIM helps prevent the accident,,,,,,
+,Falls from height,,,"Slab edges, parapets and the roof deck up to +18.00 m; stair and lift voids on every floor",,,,"The 4D model shows which edges and openings are open at each stage, so guardrails, nets and covers are planned and quantified in advance.",,,,,,
+,Falling objects / lifting operations,,,"Hoisting formwork, rebar, glass and the VRF outdoor units to the roof",,,,"Crane position, lift paths and exclusion zones are planned on the 3D site model; 4D avoids crews working directly below.",,,,,,
+,Excavation collapse,,,2.0 m deep footings and the 3.5 m deep underground cistern,,,,"Model sections show depth and nearby structures, so shoring/benching and barricades are designed before digging.",,,,,,
+,Formwork / shoring collapse,,,Six RC floor cycles of 100 mm slabs and 300×450 beams,,,,Shoring layout and concrete pour sequence are checked in the model; schedule gives enough curing time before stripping.,,,,,,
+,Struck-by / congested site,,,"Many trades at once: masonry, MEP rough-in, lifts, finishes",,,,"4D simulation sequences trades and shows site logistics (storage, access, equipment) to avoid overcrowded floors.",,,,,,
+,Electrical shock & fire,,,"Temporary power, MEP rough-in, welding/hot work",,,,Model shows conduit and pipe routes; clash detection removes on-site cutting/drilling; hot-work zones are marked.,,,,,,
+,Falls into lift shafts,,,3 lift shafts open on every floor until doors are installed,,,,Openings are tagged in the model and protected until the lift installation task in the schedule.,,,,,,
+,Lack of safety awareness,,,New workers and subcontractors,,,,3D/4D views are used in toolbox talks and safety orientations so workers can see the hazards before they start.,,,,,,
